@@ -1,0 +1,53 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Laptop",
+      "price": 999.99,
+      "category": "Electronics",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ26_XKUDsviBSr_sWoPhMjRl6OONkLljzS5g&s"
+    },
+    {
+      "id": "2",
+      "name": "Chochlates",
+      "price": 59.99,
+      "category": "Food",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWu2QzCa2tCUT8tJ4aN3IweqC6HU3vpxxL0w&s"
+    },
+    {
+      "id": "3",
+      "name": "Harry Potter Book",
+      "price": 19.99,
+      "category": "Books",
+      "image": "https://images.unsplash.com/photo-1600189261867-30e5ffe7b8da?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aGFycnklMjBwb3R0ZXIlMjBib29rfGVufDB8fDB8fHww&fm=jpg&q=60&w=3000"
+    },
+    {
+      "id": "4",
+      "name": "Smartphone",
+      "price": 699.99,
+      "category": "Electronics",
+      "image": "https://plus.unsplash.com/premium_photo-1718569200065-b5324d695bf7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c21hcnRwaG9uZSUyMGFuZHJvaWR8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000"
+    },
+    {
+      "name": "Bag",
+      "price": 49.96,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1682745230951-8a5aa9a474a0?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aGFuZGJhZ3xlbnwwfHwwfHx8MA%3D%3D&fm=jpg&q=60&w=3000",
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "name": "Watches",
+      "price": 89.99,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8d2F0Y2h8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000"
+    },
+    {
+      "name": "Kurtas",
+      "price": 2098,
+      "category": "Dress",
+      "image": "https://images.unsplash.com/photo-1597983073512-90bd150e19f6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGt1cnRpfGVufDB8fDB8fHww&fm=jpg&q=60&w=3000",
+      "id": "95ff"
+    }
+  ]
+}
